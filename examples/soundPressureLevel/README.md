@@ -4,8 +4,8 @@
 
 ## Summary
 ### Overview
-The [IM69D130](https://www.infineon.com/cms/de/product/sensor/mems-microphones/im69d130/) is designed for applications where low self-noise (high SNR), wide dynamic range, low distortions and a high acoustic overload point is required. 
-Infineon's Dual Backplate MEMS technology is based on a miniaturized symmetrical microphone design, similar as utilized in studio condenser microphones, and results in high linearity of the output signal within a dynamic range of 105dB. The microphone distortion does not exceed 1% even at sound pressure levels of 128dBSPL. The flat frequency response ( 28Hz low-frequency roll-off) and tight manufacturing tolerance result in close phase matching of the microphones, which is important for multi-microphone (array) applications.
+The [IM69D130](https://www.infineon.com/cms/de/product/sensor/mems-microphones/im69d130/) is designed for applications where low self-noise (high SNR), wide dynamic range, low distortions and a high acoustic overload point are required. 
+Infineon's Dual Backplate MEMS technology is based on a miniaturized symmetrical microphone design, similar to that utilized in studio condenser microphones, and results in high linearity of the output signal within a dynamic range of 105dB. The microphone distortion does not exceed 1% even at sound pressure levels of 128dBSPL. The flat frequency response ( 28Hz low-frequency roll-off) and tight manufacturing tolerance result in close phase matching of the microphones, which is important for multi-microphone (array) applications.
 With its low equivalent noise floor of 25dBSPL (SNR 69dB(A)) the microphone is no longer the limiting factor in the audio signal chain and enables higher performance of voice recognition algorithms. The digital microphone ASIC contains an extremely low-noise preamplifier and a high-performance sigma-delta ADC. Different power modes can be selected in order to suit specific current consumption requirements. Each IM69D130 microphone is calibrated with an advanced Infineon calibration algorithm, resulting in small sensitivity tolerances (± 1dB). The phase response is tightly matched (± 2°) between microphones, in order to support beamforming applications.
 
 The IM69D130 Microphone Shield2Go takes the PDM output of the IM69D130 and converts it to I2S using an ADAU7002 IC. The voltage level of the Shield2Go is 3.3 V and it can be directly used with the XMC 2Go as it has the Shield2Go form factor with SPI replaced by I2S.
@@ -17,7 +17,7 @@ The IM69D130 Microphone Shield2Go takes the PDM output of the IM69D130 and conve
     * Acoustic overload point at 130dBSPL
 * Sensitivity (± 1dB) and phase (± 2° @1kHz) matched
 * Flat frequency response with low frequency roll off at 28Hz
-* Very fast analog to digital conversion speed (6µs latency @1kHz
+* Very fast analog to digital conversion speed (6µs latency @1kHz)
 * Power optimized modes determined by PDM clock frequency
 * Package dimensions: 4mm x 3mm x 1.2mm
 * PDM output
@@ -37,7 +37,7 @@ The IM69D130 Microphone Shield2Go takes the PDM output of the IM69D130 and conve
 ## Usage
 Please open the example sketch `soundPressureLevel.ino` in this folder.
 
-We will guide you now through using the provided examples with a IM69D130 Microphone Shield2Go in combination with an XMC 2Go.
+We will guide you now through using the provided examples with an IM69D130 Microphone Shield2Go in combination with an XMC 2Go.
 
 ### IM69D130 Microphone Shield2Go
 The IM69D130 Microphone Shield2Go is a standalone break out board with Infineon's Shield2Go formfactor and pin out. You can connect it easily to any microcontroller of your choice which is Arduino compatible and has 3.3 V logic level (please note that the Arduino UNO has 5 V logic level and cannot be used without level shifting).

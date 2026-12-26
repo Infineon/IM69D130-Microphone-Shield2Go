@@ -9,7 +9,7 @@ import time
 import threading
 import serial
 
-# Global settings of for the serial port
+# Global settings for the serial port
 comPort = "COM3"
 baudrate = 1000000
 # .wav params
